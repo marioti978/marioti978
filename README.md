@@ -2,7 +2,7 @@
 
 Soy Mario Servando. Dirijo agentes de IA para construir mis propios programas. Yo decido qué hace falta, reparto las tareas, pongo los límites y compruebo el resultado. **El código lo escriben los agentes.**
 
-Mi trabajo es conducir un camión. Antes llevé mi propio bar once años. Estos proyectos son personales.
+Mi trabajo es conducir un camión. Antes llevé mi propio bar doce años. Estos proyectos son personales.
 
 ## Proyectos
 
@@ -40,4 +40,4 @@ Claude Academy: Claude Code 101 · Claude Code in action · Build an MCP server 
 
 ---
 
-**English** — I'm Mario Servando. I build software by directing AI agents: I decide what is needed, split up the work, set the limits and check the results. The agents write the code. My job is driving a truck; I ran my own bar for eleven years. These are personal projects: time tracking for small businesses (in daily use, free of charge), an AI invoice reader with human review, my bar's paperwork in its last months, a daily alert-review agent, reports written by one agent and checked by another, a 138-case test to choose AI models, my rules for orchestrating several agents, a study app for my kids (code here, data stays home), supervised bug bounty, and an automated investment system for myself.
+**English** — I'm Mario Servando. I build software by directing AI agents: I decide what is needed, split up the work, set the limits and check the results. The agents write the code. My job is driving a truck; I ran my own bar for twelve years. These are personal projects: time tracking for small businesses (in daily use, free of charge), an AI invoice reader with human review, my bar's paperwork in its last months, a daily alert-review agent, reports written by one agent and checked by another, a 138-case test to choose AI models, my rules for orchestrating several agents, a study app for my kids (code here, data stays home), supervised bug bounty, and an automated investment system for myself.
