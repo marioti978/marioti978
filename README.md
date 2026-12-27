@@ -33,6 +33,10 @@ Mi trabajo es conducir un camión. Antes llevé mi propio bar doce años. Estos 
 - Si algo se puede hacer sin IA, se hace sin IA.
 - Miro el resultado donde se usa: en el móvil, en la hoja, en el informe.
 
+## Colaboraciones
+
+- **NordVPN (cliente Linux):** informe de un fallo de renovación del token que forzaba el cierre de sesión, con el análisis en el código: [issue #1869](https://github.com/NordSecurity/nordvpn-linux/issues/1869).
+
 ## Certificados de IA (2026)
 
 TryHackMe: AI Security Learning Path · Agentic AI Security Learning Path · Pre Security (SEC0) · Cyber Security 101 (SEC1)
